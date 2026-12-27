@@ -18,6 +18,9 @@ An attacker may be able to execute code remotely without requiring authenticatio
 
 The case highlights the security risks associated with vulnerable third-party components and externally accessible application services.
 
+RSA Advisory RSA-2026-21 also references CVE-2026-90436. This case study focuses specifically on CVE-2026-103052.
+
+
 ### Case Information
 
 | Field | Details |
@@ -31,7 +34,7 @@ The case highlights the security risks associated with vulnerable third-party co
 | Severity | Critical |
 | CVSS Score | 9.8 |
 | CVSS Version | 3.1 |
-| CWE | CWE-290 |
+| CWE | CWE-290 (as listed in the GitHub Advisory Database)|
 | Affected Component | CT-KIP Web Service |
 | Related Technology | Apache Axis 1.x |
 | Research Source | RSA, NIST, Previdian |
@@ -50,6 +53,7 @@ CT-KIP is used to provision cryptographic material for RSA SecurID tokens.
 The service is designed to accept requests from untrusted networks without requiring authentication. Therefore, the vulnerability creates a significant security risk if the vulnerable service is exposed.
 
 The reported vulnerability could allow an unauthenticated remote attacker to execute code on an affected system.
+
 
 ---
 
@@ -219,8 +223,7 @@ Organizations using a Web Application Firewall or reverse proxy can:
 - Block direct CT-KIP ingress to the Web Tier.
 - Enforce structural validation of incoming CT-KIP request payloads against the CtkipService WSDL supplied by RSA.
 
-### Option 3: Disable Dynamic Seed Provisioning
-
+### Option 3: Disable CT-KIP on Every Web Tier
 If immediate patching is not possible, RSA provides another mitigation:
 
 - Access the RSA Operations Console.
