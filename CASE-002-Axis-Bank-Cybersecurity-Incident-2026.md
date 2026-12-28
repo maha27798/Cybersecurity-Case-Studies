@@ -140,4 +140,5 @@ A responsible cybersecurity assessment must distinguish confirmed facts from unk
 
 ---
 
-**Disclaimer:** This is an independent OSINT-based educational case study prepared using publicly available information. It is not an official investigation, an assessment commissioned by Axis Bank, or evidence of unauthorized access to the bank's systems.
+**Disclaimer:
+** This is an independent OSINT-based educational case study prepared using publicly available information. It is not an official investigation, an assessment commissioned by Axis Bank, or evidence of unauthorized access to the bank's systems.
